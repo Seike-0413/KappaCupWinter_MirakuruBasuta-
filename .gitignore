@@ -66,5 +66,8 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+GameTemplate/k2EngineLow/x64
+ミラクルバスター/Game/.vs
+GameTemplate
 ミラクルバスター/Game/.vs
 GameTemplate/k2EngineLow/x64
