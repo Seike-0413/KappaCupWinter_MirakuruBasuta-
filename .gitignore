@@ -67,3 +67,4 @@ vcpkg_installed/
 Testing/
 .cache/
 ミラクルバスター/Game/.vs
+GameTemplate/k2EngineLow/x64
