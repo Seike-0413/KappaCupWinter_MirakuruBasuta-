@@ -2,7 +2,7 @@
 #include "Stage.h"
 bool Stage::Start()
 {
-	PhysicsWorld::GetInstance()->EnableDrawDebugWireFrame();
+	//PhysicsWorld::GetInstance()->EnableDrawDebugWireFrame();
 	modelRender.Init("Assets/modelData/ground.tkm");
 
 	modelRender.SetPosition({ 0.0f,0.0f,0.0f });

@@ -28,6 +28,15 @@
     <Filter Include="UI">
       <UniqueIdentifier>{f8f0246a-0de9-491a-bfbb-21c4cc22e627}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Title">
+      <UniqueIdentifier>{2fbbc519-222c-424d-98d3-ebe622d12544}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameclear">
+      <UniqueIdentifier>{c32e4209-c35a-4806-ab33-aa25a228db2e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameover">
+      <UniqueIdentifier>{74926c88-9297-44bf-b0d5-34611f385ae6}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="stdafx.cpp" />
@@ -70,6 +79,18 @@
     <ClCompile Include="Crosshair.cpp">
       <Filter>UI</Filter>
     </ClCompile>
+    <ClCompile Include="Title.cpp">
+      <Filter>Title</Filter>
+    </ClCompile>
+    <ClCompile Include="Gameclear.cpp">
+      <Filter>Gameclear</Filter>
+    </ClCompile>
+    <ClCompile Include="Gameover.cpp">
+      <Filter>Gameover</Filter>
+    </ClCompile>
+    <ClCompile Include="Magic.cpp">
+      <Filter>Enemy</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="stdafx.h" />
@@ -108,6 +129,18 @@
     </ClInclude>
     <ClInclude Include="Crosshair.h">
       <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Title.h">
+      <Filter>Title</Filter>
+    </ClInclude>
+    <ClInclude Include="Gameover.h">
+      <Filter>Gameover</Filter>
+    </ClInclude>
+    <ClInclude Include="Gameclear.h">
+      <Filter>Gameclear</Filter>
+    </ClInclude>
+    <ClInclude Include="Magic.h">
+      <Filter>Enemy</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

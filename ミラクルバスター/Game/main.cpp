@@ -4,8 +4,8 @@
 #include<InitGUID.h>
 #include<dxgidebug.h>
 
-#include "Game.h"
-
+//#include "Game.h"
+#include"Title.h"
 
 
 void ReportLiveObjects()
@@ -34,7 +34,11 @@ int WINAPI wWinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPWSTR lpCmdLi
 	//////////////////////////////////////
 
 	//Gameクラスのオブジェクトを作成。
-	NewGO<Game>(0, "game");
+	//NewGO<Game>(0, "game");
+	//Titleクラスのオブジェクトを作成
+	NewGO<Title>(0, "title");
+
+	g_renderingEngine->SetDirectionLight(0, Vector3(10.0f, 10.0f, 10.0f), Vector3(1.0f, 1.0f, 1.0f));
 
 	//////////////////////////////////////
 	// 初期化を行うコードを書くのはここまで！！！

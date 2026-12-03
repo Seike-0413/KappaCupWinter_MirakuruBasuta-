@@ -221,6 +221,13 @@ namespace nsK2Engine {
 			return m_skeleton.FindBoneID(boneName);
 		}
 		/// <summary>
+/// ボーンの数を取得。
+/// </summary>
+		int GetNumBones() const
+		{
+			return m_skeleton.GetNumBones();
+		}
+		/// <summary>
 		/// ボーン番号からボーンを取得。
 		/// </summary>
 		/// <param name="boneNo">ボーン番号</param>
